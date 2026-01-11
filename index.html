@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fiszki Hiszpański A1–A2</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🇪🇸 Fiszki A1–A2</h1>
+    <button id="toggleTheme">🌙</button>
+  </header>
+
+  <section id="dashboard">
+    <h2>📊 Postępy</h2>
+    <div class="dash-grid">
+      <div>🔥 Streak: <span id="streak">0</span> dni</div>
+      <div>🔁 Do powtórki dziś: <span id="dueToday">0</span></div>
+      <div>✅ Opanowane fiszki: <span id="known">0</span></div>
+      <div>✍️ Odpowiedzi dziś: <span id="todayAnswers">0</span></div>
+    </div>
+  </section>
+
+  <section id="goal">
+    <h2>🎯 Cel dzienny</h2>
+    <input type="number" id="goalInput" min="5" step="5">
+    <button id="saveGoal">Zapisz</button>
+    <progress id="goalProgress" value="0" max="20"></progress>
+    <p><span id="goalCount">0</span> / <span id="goalMax">20</span></p>
+  </section>
+
+  <main>
+    <div id="card">
+      <div id="front"></div>
+      <div id="back" class="hidden"></div>
+    </div>
+
+    <div class="buttons">
+      <button id="show">Pokaż</button>
+      <button id="know">Znam ✅</button>
+      <button id="dontKnow">Nie znam ❌</button>
+    </div>
+
+    <div class="test hidden" id="test">
+      <p id="question"></p>
+      <input type="text" id="answer" placeholder="Wpisz odpowiedź">
+      <button id="check">Sprawdź</button>
+      <p id="result"></p>
+      <button id="playAudio">🔊</button>
+    </div>
+
+    <div class="mode-buttons">
+      <button id="modeCards">Fiszki</button>
+      <button id="modeTest">Test pisemny ✍️</button>
+    </div>
+
+    <p id="stats"></p>
+  </main>
+
+  <script src="flashcards.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

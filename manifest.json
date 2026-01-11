@@ -1,0 +1,9 @@
+{
+  "name": "Fiszki Hiszpański A1–A2",
+  "short_name": "Fiszki 🇪🇸",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#121212",
+  "icons": []
+}

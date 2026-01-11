@@ -1,0 +1,3 @@
+// Cała logika SRS, testów, dashboardu, audio itd.
+// ... Tutaj wklej wszystkie fragmenty z wcześniejszych kroków app.js ...
+alert("Dla testów: wklej kompletny app.js z poprzednich modułów");
